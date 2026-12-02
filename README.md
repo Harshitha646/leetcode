@@ -21,4 +21,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Harshitha646/leetcode/tree/master/0041-first-missing-positive) |
+## Database
+|  |
+| ------- |
+| [0180-consecutive-numbers](https://github.com/Harshitha646/leetcode/tree/master/0180-consecutive-numbers) |
 <!---LeetCode Topics End-->
