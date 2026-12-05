@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Harshitha646/leetcode/tree/master/0041-first-missing-positive) |
+| [0045-jump-game-ii](https://github.com/Harshitha646/leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Harshitha646/leetcode/tree/master/0053-maximum-subarray) |
 ## Hash Table
 |  |
@@ -33,5 +34,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Harshitha646/leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Harshitha646/leetcode/tree/master/0053-maximum-subarray) |
+## Greedy
+|  |
+| ------- |
+| [0045-jump-game-ii](https://github.com/Harshitha646/leetcode/tree/master/0045-jump-game-ii) |
 <!---LeetCode Topics End-->
